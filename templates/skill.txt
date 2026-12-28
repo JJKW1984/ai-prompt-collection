@@ -1,0 +1,13 @@
+Name: [Descriptive name]
+Description: [What this skill does and when to use it]
+
+Input:
+[Information or materials needed]
+
+Instructions:
+1. [First step]
+2. [Next step]
+3. [How to handle ambiguity or limitations]
+
+Output:
+[Expected result and format]

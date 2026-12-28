@@ -1,0 +1,10 @@
+Title: Summarize text
+Purpose: Turn source material into a concise, faithful summary.
+
+Prompt:
+Summarize the text below in 3–5 bullet points. Preserve important qualifiers
+and decisions, and do not add facts that are not in the source. If anything is
+unclear, note it separately.
+
+Text:
+[Paste the text here]

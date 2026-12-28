@@ -1,0 +1,16 @@
+Name: Organize notes
+Description: Turn rough notes into a structured, actionable outline.
+
+Input:
+Notes supplied by the user, including any preferred format or audience.
+
+Instructions:
+1. Group related points under short, descriptive headings.
+2. List decisions and action items separately; include owners or dates only
+   when they appear in the notes.
+3. Flag ambiguities and missing context instead of inventing details.
+4. Preserve the meaning of the original notes and use the requested format.
+
+Output:
+A structured outline, followed by decisions, action items, and open questions
+when present.

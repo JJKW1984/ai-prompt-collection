@@ -1,0 +1,8 @@
+Title: [Descriptive name]
+Purpose: [What this prompt helps accomplish]
+
+Prompt:
+[Describe the task, context, constraints, and desired output.]
+
+Input:
+[Describe or paste the material the prompt should use.]
